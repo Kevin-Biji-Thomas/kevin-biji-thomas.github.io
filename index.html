@@ -4,133 +4,164 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Kevin Biji Thomas — Aspiring Theoretical Physicist exploring computational astrophysics, dark matter and the core-cusp problem.">
 <meta name="theme-color" content="#080d19">
-<title>Kevin Biji Thomas | Theoretical Physics</title>
+
+<title>Kevin Biji Thomas | Aspiring Theoretical Physicist</title>
+
+<meta name="description" content="Kevin Biji Thomas — aspiring theoretical physicist exploring astrophysics, dark matter, the core-cusp problem and computational physics.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root {
   --bg: #080d19;
-  --panel: #101a2c;
-  --text: #edf2ff;
-  --muted: #9baac3;
-  --blue: #79b8ff;
+  --panel: #111b2d;
+  --blue: #82bfff;
+  --text: #edf3ff;
+  --muted: #a0aec4;
   --border: rgba(148,163,184,.16);
 }
 
-* { box-sizing: border-box; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 html { scroll-behavior: smooth; }
 
 body {
-  margin: 0;
-  background:
-    radial-gradient(ellipse at 80% 10%, #172c50 0%, transparent 38%),
-    radial-gradient(ellipse at 10% 50%, #111c35 0%, transparent 40%),
-    var(--bg);
+  background: var(--bg);
   color: var(--text);
-  font-family: Inter, "Segoe UI", Arial, sans-serif;
-  line-height: 1.7;
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.8;
 }
 
-a { color: inherit; text-decoration: none; }
+a {
+  color: inherit;
+  text-decoration: none;
+}
 
 .container {
-  width: min(1050px, 90%);
+  width: min(1080px, 90%);
   margin: auto;
 }
 
+/* NAVIGATION */
+
 nav {
+  min-height: 82px;
   display: flex;
-  justify-content: space-between;
   align-items: center;
-  padding: 24px 0;
+  justify-content: space-between;
   border-bottom: 1px solid var(--border);
 }
 
 .logo {
-  font-size: 1.35rem;
-  font-weight: 800;
-  letter-spacing: 2px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 1.6rem;
+  font-weight: 700;
 }
 
 .logo span { color: var(--blue); }
 
 .navlinks {
   display: flex;
-  gap: 25px;
-  font-size: .9rem;
+  gap: 22px;
+  font-size: .84rem;
   color: var(--muted);
 }
 
 .navlinks a:hover { color: var(--blue); }
 
+/* HERO */
+
 .hero {
-  min-height: 570px;
+  min-height: 650px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 85px 0;
-  position: relative;
+  padding: 100px 8%;
+  border-bottom: 1px solid var(--border);
+
+  background:
+    linear-gradient(90deg,
+      rgba(5,10,22,.94),
+      rgba(5,10,22,.70),
+      rgba(5,10,22,.35)),
+    linear-gradient(0deg,
+      #080d19 0%,
+      transparent 40%),
+    url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=2200&q=85')
+    center/cover no-repeat;
 }
 
 .eyebrow {
   color: var(--blue);
-  font-size: .76rem;
+  text-transform: uppercase;
+  font-size: .75rem;
   letter-spacing: 3px;
   font-weight: 700;
-  text-transform: uppercase;
 }
 
 .hero h1 {
-  font-size: clamp(2.7rem, 7vw, 5.4rem);
-  line-height: 1.08;
-  letter-spacing: -3px;
-  margin: 20px 0;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2.6rem, 6vw, 5rem);
+  line-height: 1.12;
+  letter-spacing: -2px;
   max-width: 850px;
+  margin: 25px 0;
 }
 
-.hero h1 span {
-  color: var(--blue);
-}
+.hero h1 span { color: var(--blue); }
 
 .hero p {
+  color: #c0cce0;
   max-width: 650px;
-  color: var(--muted);
-  font-size: 1.08rem;
+  font-size: 1.04rem;
 }
 
 .actions {
   display: flex;
+  gap: 12px;
   flex-wrap: wrap;
-  gap: 14px;
-  margin-top: 28px;
+  margin-top: 32px;
 }
 
 .btn {
   display: inline-block;
-  padding: 12px 22px;
-  border-radius: 7px;
-  font-size: .9rem;
-  font-weight: 600;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-size: .88rem;
+  font-weight: 700;
   transition: .2s;
 }
 
 .primary {
   background: var(--blue);
-  color: #08111f;
+  color: #07111f;
 }
 
-.primary:hover { background: #b3d7ff; transform: translateY(-2px); }
+.primary:hover {
+  background: #b7dbff;
+  transform: translateY(-2px);
+}
 
 .secondary {
-  border: 1px solid var(--border);
-  color: var(--text);
+  border: 1px solid rgba(255,255,255,.35);
+  color: white;
 }
 
-.secondary:hover { border-color: var(--blue); }
+.secondary:hover {
+  border-color: var(--blue);
+  color: var(--blue);
+}
 
-section { padding: 75px 0; }
+/* SECTIONS */
+
+section { padding: 85px 0; }
 
 .section-label {
   color: var(--blue);
@@ -140,28 +171,38 @@ section { padding: 75px 0; }
 }
 
 h2 {
-  font-size: clamp(1.8rem, 4vw, 2.5rem);
-  margin: 10px 0 25px;
-  letter-spacing: -1px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin: 12px 0 28px;
+  line-height: 1.2;
 }
 
 .intro {
-  max-width: 760px;
+  max-width: 780px;
   color: var(--muted);
-  font-size: 1.04rem;
+  font-size: 1.03rem;
 }
 
-.research {
-  background: rgba(16,26,44,.72);
+.panel {
+  margin-top: 30px;
+  background: var(--panel);
   border: 1px solid var(--border);
   padding: 32px;
-  border-radius: 13px;
-  margin-top: 30px;
+  border-radius: 12px;
 }
 
-.research h3 { color: var(--blue); }
+.panel h3 {
+  color: var(--blue);
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+}
 
-.research p { color: var(--muted); }
+.panel p {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+/* CARDS */
 
 .grid {
   display: grid;
@@ -171,48 +212,111 @@ h2 {
 }
 
 .card {
-  background: rgba(16,26,44,.8);
-  border: 1px solid var(--border);
-  border-radius: 12px;
   padding: 25px;
+  border: 1px solid var(--border);
+  background: rgba(17,27,45,.85);
+  border-radius: 11px;
   transition: .25s;
 }
 
 .card:hover {
-  border-color: rgba(121,184,255,.6);
   transform: translateY(-4px);
+  border-color: rgba(130,191,255,.55);
 }
 
-.card .number {
+.number {
   color: var(--blue);
-  font-size: .8rem;
+  font-size: .75rem;
   letter-spacing: 2px;
 }
 
-.card h3 { margin: 10px 0; }
+.card h3 {
+  font-family: 'Space Grotesk', sans-serif;
+  margin: 12px 0;
+}
 
-.card p { color: var(--muted); font-size: .94rem; }
+.card p {
+  color: var(--muted);
+  font-size: .94rem;
+}
 
-.card a {
+.project-link {
+  display: inline-block;
+  margin-top: 15px;
   color: var(--blue);
   font-size: .9rem;
+  font-weight: 600;
 }
+
+.project-link:hover { text-decoration: underline; }
+
+/* TAGS */
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.tag {
+  border: 1px solid var(--border);
+  padding: 6px 13px;
+  border-radius: 30px;
+  color: #c8d9ee;
+  font-size: .82rem;
+}
+
+/* FOOTER */
 
 footer {
+  padding: 40px 0;
   border-top: 1px solid var(--border);
-  padding: 30px 0;
   color: var(--muted);
-  font-size: .85rem;
   text-align: center;
+  font-size: .85rem;
 }
 
+footer a { color: var(--blue); }
+
+.footer-links {
+  display: flex;
+  justify-content: center;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin: 18px 0;
+}
+
+.footer-links a:hover { text-decoration: underline; }
+
+/* MOBILE */
+
 @media(max-width:650px) {
-  .navlinks { gap: 12px; font-size: .76rem; }
-  .hero { min-height: 480px; padding: 65px 0; }
-  .hero h1 { letter-spacing: -1.5px; }
+  .navlinks {
+    gap: 11px;
+    font-size: .7rem;
+  }
+
+  .hero {
+    min-height: 590px;
+    padding: 65px 7%;
+  }
+
+  .hero h1 { letter-spacing: -1px; }
+
   .grid { grid-template-columns: 1fr; }
-  section { padding: 55px 0; }
-  .research { padding: 23px; }
+
+  section { padding: 60px 0; }
+
+  .panel { padding: 23px; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+
+  *, *::before, *::after {
+    transition-duration: .01ms !important;
+  }
 }
 </style>
 </head>
@@ -221,132 +325,417 @@ footer {
 
 <div class="container">
 
+<!-- NAVIGATION -->
+
 <nav>
-  <a href="#" class="logo">KBT<span>.</span></a>
+  <a class="logo" href="#">KEVIN<span>.</span></a>
+
   <div class="navlinks">
     <a href="#about">About</a>
     <a href="#research">Research</a>
-    <a href="#interests">Interests</a>
+    <a href="#toolkit">Toolkit</a>
     <a href="#projects">Projects</a>
+    <a href="#connect">Connect</a>
   </div>
 </nav>
 
+<!-- HERO -->
+
 <header class="hero">
-  <div class="eyebrow">Theoretical Physics · Computational Astrophysics</div>
+
+  <div class="eyebrow">
+    Aspiring Theoretical Physicist
+  </div>
 
   <h1>
-    Exploring the universe<br>
-    through <span>physics & code.</span>
+    Understanding the universe through
+    <span>physics, mathematics and computation.</span>
   </h1>
 
   <p>
-    I'm Kevin Biji Thomas, an aspiring theoretical physicist
-    interested in understanding the universe through theoretical
-    physics, computational methods and scientific exploration.
+    I'm Kevin Biji Thomas, an 18-year-old aspiring
+    theoretical physicist currently on a gap year.
+    Exploring astrophysics, cosmology and the
+    computational approaches used to investigate
+    the universe.
   </p>
 
   <div class="actions">
-    <a href="#research" class="btn primary">Explore my research ↗</a>
-    <a href="https://github.com/Kevin-Biji-Thomas"
-       class="btn secondary" target="_blank" rel="noopener noreferrer">
-       GitHub Profile ↗
+
+    <a href="#research" class="btn primary">
+      Explore my research →
     </a>
+
+    <a href="https://github.com/Kevin-Biji-Thomas"
+       class="btn secondary"
+       target="_blank"
+       rel="noopener noreferrer">
+      GitHub ↗
+    </a>
+
+    <a href="https://www.linkedin.com/in/kevin-biji-thomas-541681360/"
+       class="btn secondary"
+       target="_blank"
+       rel="noopener noreferrer">
+      LinkedIn ↗
+    </a>
+
+    <a href="https://orcid.org/0009-0002-1952-9978"
+       class="btn secondary"
+       target="_blank"
+       rel="noopener noreferrer">
+      ORCID ↗
+    </a>
+
   </div>
+
 </header>
 
+<!-- ABOUT -->
+
 <section id="about">
-  <div class="section-label">01 / ABOUT</div>
-  <h2>A curiosity for the cosmos.</h2>
+
+  <div class="section-label">01 / ABOUT ME</div>
+
+  <h2>A journey into theoretical physics.</h2>
+
   <p class="intro">
-    I am an aspiring theoretical physicist with interests in
-    astrophysics, cosmology and the mathematical foundations
-    of the physical universe. I use programming and computational
-    approaches to explore scientific questions and investigate
-    physical systems.
+    I'm an aspiring theoretical physicist with interests
+    in astrophysics, cosmology and computational physics.
+
+    Currently on a gap year, I'm using this time to
+    strengthen my foundations in mathematics and physics,
+    explore scientific problems and develop my
+    computational skills.
+
+    I'm particularly fascinated by the mathematical
+    foundations of the universe and the role of
+    computation in understanding complex physical systems.
   </p>
+
 </section>
+
+<!-- RESEARCH -->
 
 <section id="research">
-  <div class="section-label">02 / CURRENT WORK</div>
-  <h2>Research focus.</h2>
 
-  <div class="research">
-    <div class="eyebrow">Dark Matter · Galactic Dynamics</div>
+  <div class="section-label">02 / CURRENT RESEARCH</div>
+
+  <h2>Questions about the universe.</h2>
+
+  <div class="panel">
+
+    <div class="eyebrow">
+      DARK MATTER · GALACTIC DYNAMICS
+    </div>
+
     <h3>The Core-Cusp Problem</h3>
+
     <p>
-      My current work focuses on the core-cusp problem,
-      one of the longstanding questions in the study of
-      dark matter and the internal structure of galaxies.
+      My current research interests centre around
+      the core-cusp problem, a longstanding question
+      concerning the central density distribution
+      of dark matter within galaxies.
     </p>
+
     <p>
-      I am exploring this problem through computational
-      astrophysics, numerical methods and scientific simulations.
+      I'm exploring this problem through computational
+      astrophysics, numerical methods and the study
+      of galactic dynamics.
     </p>
+
+    <p>
+      This is an ongoing part of my journey into
+      theoretical and computational astrophysics.
+    </p>
+
   </div>
+
 </section>
 
+<!-- TOOLKIT -->
+
+<section id="toolkit">
+
+  <div class="section-label">03 / COMPUTATIONAL TOOLKIT</div>
+
+  <h2>Physics meets computation.</h2>
+
+  <p class="intro">
+    Programming and computational methods are important
+    parts of how I explore astrophysical systems
+    and scientific questions.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="number">01 / PROGRAMMING</div>
+      <h3>Python</h3>
+      <p>
+        My primary programming language for scientific
+        computing, analysis and computational projects.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="number">02 / VISUALIZATION</div>
+      <h3>Matplotlib</h3>
+      <p>
+        Scientific plotting, visualization and
+        interpreting computational results.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="number">03 / ASTROPHYSICS</div>
+      <h3>GravSphere2</h3>
+      <p>
+        Experience using GravSphere2 in the context
+        of astrophysical modelling and research.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="number">04 / SIMULATIONS</div>
+      <h3>Barnes–Hut Algorithm</h3>
+      <p>
+        Computational exploration of gravitational
+        N-body systems using the Barnes–Hut approach.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="tags">
+    <span class="tag">Python</span>
+    <span class="tag">Matplotlib</span>
+    <span class="tag">Computational Astrophysics</span>
+    <span class="tag">Numerical Methods</span>
+    <span class="tag">Scientific Visualization</span>
+  </div>
+
+</section>
+
+<!-- INTERESTS -->
+
 <section id="interests">
-  <div class="section-label">03 / RESEARCH INTERESTS</div>
+
+  <div class="section-label">04 / RESEARCH INTERESTS</div>
+
   <h2>Fields that fascinate me.</h2>
 
   <div class="grid">
+
     <div class="card">
       <div class="number">01</div>
       <h3>Theoretical Physics</h3>
-      <p>Mathematical frameworks and fundamental physical principles.</p>
+      <p>
+        Exploring the mathematical frameworks
+        and fundamental principles of physics.
+      </p>
     </div>
 
     <div class="card">
       <div class="number">02</div>
       <h3>Astrophysics & Cosmology</h3>
-      <p>Dark matter, galaxies and the large-scale structure of the universe.</p>
+      <p>
+        Understanding galaxies, dark matter
+        and the large-scale universe.
+      </p>
     </div>
 
     <div class="card">
       <div class="number">03</div>
-      <h3>Computational Astrophysics</h3>
-      <p>Using numerical approaches and simulations to investigate astrophysical systems.</p>
+      <h3>Galactic Dynamics</h3>
+      <p>
+        Investigating the structure, motion
+        and gravitational behaviour of galaxies.
+      </p>
     </div>
 
     <div class="card">
       <div class="number">04</div>
-      <h3>Scientific Computing</h3>
-      <p>Programming and computational tools for scientific exploration.</p>
+      <h3>Computational Physics</h3>
+      <p>
+        Using numerical approaches and simulations
+        to investigate physical systems.
+      </p>
     </div>
+
   </div>
+
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
-  <div class="section-label">04 / SELECTED WORK</div>
+
+  <div class="section-label">05 / SELECTED WORK</div>
+
   <h2>Projects & explorations.</h2>
+
   <p class="intro">
-    A collection of my programming, computational and
-    scientific projects.
+    A collection of my scientific, computational
+    and programming projects.
   </p>
 
-  <div class="research">
-    <h3>Explore my GitHub repositories</h3>
+  <div class="panel">
+
+    <h3>Explore my GitHub repositories.</h3>
+
     <p>
-      Discover my ongoing projects, source code and scientific work.
+      From astrophysical investigations to computational
+      simulations, explore the projects I've been
+      working on.
     </p>
-    <a class="btn primary"
+
+    <a class="project-link"
        href="https://github.com/Kevin-Biji-Thomas?tab=repositories"
-       target="_blank" rel="noopener noreferrer">
-       View all repositories ↗
+       target="_blank"
+       rel="noopener noreferrer">
+      Browse all repositories →
     </a>
+
   </div>
+
 </section>
 
+<!-- JOURNEY -->
+
+<section id="journey">
+
+  <div class="section-label">06 / THE JOURNEY</div>
+
+  <h2>Still learning. Always exploring.</h2>
+
+  <div class="panel">
+
+    <h3>Currently on a gap year.</h3>
+
+    <p>
+      I'm using this period to strengthen my foundations
+      in mathematics and physics, explore computational
+      astrophysics and develop my research interests.
+    </p>
+
+    <p>
+      My long-term ambition is to pursue theoretical
+      physics research and contribute to our understanding
+      of the universe.
+    </p>
+
+    <p>
+      This website is a living record of that journey:
+      the projects I undertake, the questions I explore
+      and the things I learn along the way.
+    </p>
+
+  </div>
+
+</section>
+
+<!-- CONNECT -->
+
+<section id="connect">
+
+  <div class="section-label">07 / CONNECT</div>
+
+  <h2>Find me elsewhere.</h2>
+
+  <p class="intro">
+    Connect with me and follow my academic,
+    professional and scientific journey.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <div class="number">CODE & COMPUTATION</div>
+      <h3>GitHub</h3>
+      <p>
+        My programming projects, computational
+        experiments and scientific explorations.
+      </p>
+
+      <a class="project-link"
+         href="https://github.com/Kevin-Biji-Thomas"
+         target="_blank"
+         rel="noopener noreferrer">
+        Visit GitHub →
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="number">PROFESSIONAL NETWORK</div>
+      <h3>LinkedIn</h3>
+      <p>
+        My professional profile and academic journey.
+      </p>
+
+      <a class="project-link"
+         href="https://www.linkedin.com/in/kevin-biji-thomas-541681360/"
+         target="_blank"
+         rel="noopener noreferrer">
+        Connect on LinkedIn →
+      </a>
+    </div>
+
+    <div class="card">
+      <div class="number">RESEARCH IDENTIFIER</div>
+      <h3>ORCID</h3>
+      <p>
+        My persistent researcher identifier
+        and scholarly record.
+      </p>
+
+      <a class="project-link"
+         href="https://orcid.org/0009-0002-1952-9978"
+         target="_blank"
+         rel="noopener noreferrer">
+        View ORCID profile →
+      </a>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
 <footer>
-  <p>Kevin Biji Thomas</p>
+
+  <p><strong>Kevin Biji Thomas</strong></p>
+
   <p>Curiosity drives discovery.</p>
-  <a href="https://github.com/Kevin-Biji-Thomas"
-     target="_blank" rel="noopener noreferrer">
-     GitHub ↗
-  </a>
+
+  <div class="footer-links">
+
+    <a href="https://github.com/Kevin-Biji-Thomas"
+       target="_blank"
+       rel="noopener noreferrer">
+      GitHub
+    </a>
+
+    <a href="https://www.linkedin.com/in/kevin-biji-thomas-541681360/"
+       target="_blank"
+       rel="noopener noreferrer">
+      LinkedIn
+    </a>
+
+    <a href="https://orcid.org/0009-0002-1952-9978"
+       target="_blank"
+       rel="noopener noreferrer">
+      ORCID
+    </a>
+
+  </div>
+
   <p>© 2026 Kevin Biji Thomas</p>
+
 </footer>
 
 </div>
+
 </body>
 </html>

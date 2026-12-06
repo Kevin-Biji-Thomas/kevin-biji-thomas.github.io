@@ -1,0 +1,5 @@
+
+User-agent: *
+Allow: /
+
+Sitemap: https://kevin-biji-thomas.github.io/sitemap.xml
